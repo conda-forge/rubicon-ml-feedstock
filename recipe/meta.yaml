@@ -1,5 +1,5 @@
 {% set name = "rubicon-ml" %}
-{% set version = "0.15.4" %}
+{% set version = "0.15.5" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: d1e906c70e1dcf7b1640b4cbbe67cd39581c71fbd258cf3121f88ccb622eb6d0
+  sha256: 81899e4a9efedbdba0a20f4aa61f3439d5441f07fafce1c2ae7d003ba4f2d087
 
 build:
   number: 0
