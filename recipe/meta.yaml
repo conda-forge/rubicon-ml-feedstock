@@ -1,5 +1,5 @@
 {% set name = "rubicon-ml" %}
-{% set version = "0.15.4" %}
+{% set version = "0.15.5" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: d1e906c70e1dcf7b1640b4cbbe67cd39581c71fbd258cf3121f88ccb622eb6d0
+  sha256: 81899e4a9efedbdba0a20f4aa61f3439d5441f07fafce1c2ae7d003ba4f2d087
 
 build:
   number: 0
@@ -22,19 +22,19 @@ requirements:
     - pip
     - python {{ python_min }}
   run:
-    - click <=8.4.2,>=7.1
+    - click <=8.5.1,>=7.1
     - dash <=2.18.2,>=2.0.0
     - dash-bootstrap-components <=1.7.1,>=1.0.0
-    - fsspec <=2026.7.0,>=2021.4.0
+    - fsspec <=2026.9.0,>=2021.4.0
     - intake <=2.0.9,>=0.5.2
-    - jsonpath-ng <=1.8.0,>=1.5.3
-    - numpy <=2.5.2,>=1.22.0
-    - pandas <=3.0.5,>=1.0
-    - pyarrow <=25.0.1,>=14.0.1
+    - jsonpath-ng <=1.18.0,>=1.5.3
+    - numpy <=2.5.5,>=1.22.0
+    - pandas <=3.1.2,>=1.0
+    - pyarrow <=26.0.1,>=14.0.1
     - python >={{ python_min }}
-    - pyyaml <=6.0.3,>=5.4.0
-    - s3fs <=2026.7.0,>=0.4
-    - scikit-learn <=1.9.0,>=0.22.0
+    - pyyaml <=6.0.5,>=5.4.0
+    - s3fs <=2026.9.0,>=0.4
+    - scikit-learn <=1.10.0,>=0.22.0
 
 test:
   imports:
